@@ -1,10 +1,16 @@
 # atlas-088-hisstools-granular
 
-Academic sample-based granular synth (stream & cloud modes)
+**Cloud window** · Scatter overlapping grains from a sample.
+
+![Atlas 088 Cloud window CLAP editor with Tune, Drift, Width and Shape controls](docs/screenshot.png)
+
+[More in Samplers and loops](https://github.com/offlineartisan/gedk-atlas#samplers-and-loops) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [AlexHarker/HISSTools_Granular](https://github.com/AlexHarker/HISSTools_Granular) (BSD-3-Clause) as a real-time stereo CLAP plugin (Sampler / MIDI / Utility) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Academic sample-based granular synth (stream & cloud modes)
 
 ## Download (Linux & macOS CLAP)
 
